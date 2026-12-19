@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모든은행 아파트담보대출</title>
+<script>
+// 바꿀 값은 이 DESIGN 하나뿐이에요. 아래 모든 화면이 이 값을 따라 바뀌어요.
+const DESIGN = {
+  brand: "모든은행 아파트담보대출",     // 가게 이름
+  logo: "",                           // 로고 그림 주소. 비우면 가게 이름 첫 글자가 보여요
+  colors: { main: "#333d4b", background: "#ffffff", accent: "#d1d6db", text: "#191f28" }, // 메인(버튼·강조 글자) · 바탕(페이지) · 강조(그림·막대) · 글자(본문)
+  font: { family: "Pretendard Variable", css: "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" }, // 글꼴 이름과 글꼴 CSS 주소
+  radius: { button: 16, card: 24 },   // 모서리 둥글기(px). 알약 버튼은 button을 999로
+  products: [                         // 상품 3개. label은 이름, mark는 그림이 없을 때 크게 보일 글자, image는 그림 주소
+    { label: "아파트 구입자금", mark: "1", image: "" },
+    { label: "대환대출 갈아타기", mark: "2", image: "" },
+    { label: "생활안정자금", mark: "3", image: "" }
+  ],
+  preview: { title: "우리 집 대출이자\n줄이기 챌린지", adTitle: "매달 내는 대출이자, 줄일 수 있을까요?", adCopy: "같은 아파트, 다른 금리!", adButton: "금리·한도 비교 상담 신청" } // 미리보기용 글자
+};
+</script>
+<style id="legacy-styles" media="not all">*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{color:#191f28;word-break:keep-all;overflow-wrap:anywhere;background:#fff;margin:0;line-height:1.55}.wrap{width:min(100% - 32px,1080px);margin:0 auto;padding:40px 0 72px}section.sec{margin-top:56px}h1{letter-spacing:-.03em;margin:0;font-size:1.75rem}h2{letter-spacing:-.02em;margin:0 0 6px;font-size:1.25rem}.lead{color:#6b7684;margin:0 0 20px;font-size:.9375rem}.head{flex-wrap:wrap;align-items:center;gap:14px;display:flex}.hq{border-radius:16px;place-items:center;width:56px;height:56px;font-size:1.5rem;font-weight:700;display:grid;overflow:hidden}.hq img,.lg img{object-fit:cover;width:100%;height:100%;display:block}.head small{color:#6b7684;font-size:.9375rem;display:block}.sw{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;display:grid}.swatch{background:#f2f4f6;border-radius:20px;overflow:hidden}.swatch i{border-bottom:1px solid #0000000f;height:96px;display:block}.swatch div{padding:14px 16px}.swatch b{font-size:1rem;display:block}.swatch code{color:#4e5968;font-size:.875rem}.swatch p{color:#6b7684;margin:4px 0 0;font-size:.8125rem}.derived{grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;margin-top:20px;display:grid}.dv{color:#4e5968;font-size:.75rem}.dv i{border:1px solid #00000014;border-radius:10px;height:36px;margin-bottom:6px;display:block}.dv b{color:#191f28;font-size:.75rem;display:block}.stage{background:var(--page);border-radius:24px;padding:28px}.stage .s{display:block}.row{flex-wrap:wrap;align-items:center;gap:12px;display:flex}.btn{font:inherit;cursor:default;border-radius:var(--rb);border:0;min-height:56px;padding:12px 24px;font-size:17px;font-weight:700}.btn.p{background:var(--action);color:var(--actionInk)}.btn.s2{background:var(--wash);color:var(--ink)}.btn.ad{background:var(--action);color:var(--actionInk)}.tiles{grid-template-columns:repeat(3,minmax(0,150px));gap:12px;display:grid}.tile{background:var(--wash);border-radius:var(--rc);text-align:center;color:var(--ink);padding:10px 10px 14px;font-size:15px;font-weight:600}.slot{aspect-ratio:1;border-radius:calc(var(--rc) * .6);background:var(--paper);color:var(--accent);place-items:center;margin-bottom:10px;font-size:44px;font-weight:700;line-height:1;display:grid;position:relative;overflow:hidden}.slot img{object-fit:cover;width:100%;height:100%;position:absolute;inset:0}.card{background:var(--wash);border-radius:var(--rc);max-width:340px;color:var(--ink);padding:20px}.card b{margin-bottom:4px;font-size:17px;display:block}.card span{color:var(--muted);font-size:15px}.badge{background:var(--wash);color:var(--muted);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;display:inline-block}.type{gap:14px;display:grid}.type div{background:#f2f4f6;border-radius:16px;padding:16px 20px}.type small{color:#6b7684;margin-bottom:4px;font-size:.8125rem;display:block}.phones{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));justify-items:center;gap:24px;display:grid}.cap{text-align:center;margin:0 0 10px;font-size:.9375rem;font-weight:700}.phone{background:var(--page);width:min(100%,320px);height:640px;color:var(--ink);border:1px solid #0000001a;border-radius:32px;flex-direction:column;padding:20px 18px;display:flex;position:relative;overflow:hidden}.pb{color:var(--accent);align-items:center;gap:8px;margin:0;font-size:14px;font-weight:600;display:flex}.lg{background:var(--hero);width:26px;height:26px;color:var(--heroInk);border-radius:8px;flex:none;place-items:center;font-size:13px;font-weight:700;display:grid;overflow:hidden}.phone h3{letter-spacing:-.03em;white-space:pre-line;margin:12px 0 8px;font-size:26px;line-height:1.36}.phone .sub{color:var(--muted);margin:0;font-size:15px;line-height:1.55}.phone .grow{flex:1;place-items:center;min-height:0;display:grid}.phone .slot{width:70%;margin:0}.phone .btn{width:100%;min-height:52px;font-size:16px}.phone .stack{gap:8px;display:grid}.ptiles{gap:8px;margin-top:8px;display:grid}.ptile{background:var(--wash);border-radius:var(--rb);align-items:center;gap:12px;padding:10px 14px;font-size:15px;font-weight:600;display:flex}.ptile .slot{border-radius:10px;flex:none;width:44px;height:44px;margin:0;font-size:22px}.ptile.on{background:color-mix(in srgb,var(--accent) 10%,var(--paper));box-shadow:inset 0 0 0 2px var(--hero);color:var(--hero)}.hud{justify-content:space-between;align-items:flex-end;margin:8px 0 12px;display:flex}.hud small{color:var(--muted);font-size:12px;display:block}.hud b{letter-spacing:-.03em;font-size:26px}.dots{gap:5px;padding-bottom:6px;display:flex}.dots i{background:var(--wash);border-radius:50%;width:9px;height:9px}.dots i.f{background:var(--accent)}.field{border-radius:var(--rc);background:var(--wash);flex:1;grid-template-columns:repeat(5,1fr);padding-left:26px;display:grid;position:relative;overflow:hidden}.lane{position:relative;box-shadow:inset 1px 0 #0000000d}.stick{background:var(--accent);border-radius:12px;width:22px;height:96px;margin-left:-11px;position:absolute;left:50%}.key{background:var(--paper);width:28px;height:28px;color:var(--muted);border-radius:9px;place-items:center;margin-left:-14px;font-size:13px;font-weight:700;display:grid;position:absolute;bottom:10px;left:50%}.zone{color:var(--muted);border-top:1px dashed #00000024;padding:3px 0 0 4px;font-size:10px;font-weight:700;position:absolute;left:0;right:0}.zone.z1{background:color-mix(in srgb,var(--accent) 14%,transparent);height:20%;top:0}.zone.z2{top:20%}.zone.z3{top:45%}.zone.z4{top:70%}.adtag{background:var(--wash);color:var(--muted);border-radius:999px;margin-left:auto;padding:3px 9px;font-size:11px;font-weight:600}.phone .adimg{margin:14px 0}.phone .adimg .slot{aspect-ratio:4/3;border-radius:var(--rc);width:100%}.copy{color:var(--muted);white-space:pre-line;margin:0 0 14px;font-size:15px}.shareimg{aspect-ratio:1200/630;background:var(--page);width:min(100%,720px);color:var(--ink);border:1px solid #0000001a;border-radius:20px;flex-direction:column;justify-content:space-between;padding:5cqw 6cqw;display:flex;overflow:hidden;container-type:inline-size}.shareimg .pb{font-size:3cqw}.shareimg .lg{border-radius:1.2cqw;width:4.6cqw;height:4.6cqw;font-size:2.4cqw}.shareimg .row2{justify-content:space-between;align-items:flex-end;gap:3cqw;display:flex}.shareimg h3{letter-spacing:-.03em;white-space:pre-line;margin:0;font-size:6.2cqw;line-height:1.25}.shareimg .three{grid-template-columns:repeat(3,13cqw);gap:2cqw;display:grid}.shareimg .three .slot{background:var(--wash);border-radius:2cqw;margin:0;font-size:6cqw}.fav{border-radius:calc(var(--rc) * 1.2);background:var(--hero);width:180px;height:180px;color:var(--heroInk);place-items:center;font-size:88px;font-weight:700;display:grid;overflow:hidden}.fav img{object-fit:cover;width:100%;height:100%}.note{color:#6b7684;margin:10px 0 0;font-size:.875rem}.two{flex-wrap:wrap;align-items:flex-start;gap:36px;display:flex}textarea{color:#191f28;resize:vertical;background:#f2f4f6;border:0;border-radius:16px;width:100%;min-height:210px;padding:16px;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace}.pbtn{color:#fff;font:inherit;cursor:pointer;background:#191f28;border:0;border-radius:14px;min-height:52px;margin-top:12px;padding:14px 22px;font-weight:700}.pbtn:focus-visible,textarea:focus-visible{outline-offset:3px;outline:3px solid #3182f6}</style>
+  <script type="module" crossorigin src="./index-Ckl8vfRt.js"></script>
+</head>
+<body>
+<div id="root"></div>
+<script>
+if (new URLSearchParams(location.search).has('design-system')) {
+document.title = '디자인 시스템';
+document.getElementById('legacy-styles').media = 'all';
+document.getElementById('root').className = 'wrap';
+// ---- 계산 도우미 (바꾸지 않아요) ----
+function rgb(h){h=h.replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');return [0,2,4].map(i=>parseInt(h.slice(i,i+2),16));}
+function hex(a){return '#'+a.map(v=>Math.max(0,Math.min(255,Math.round(v))).toString(16).padStart(2,'0')).join('');}
+function mix(a,b,t){const x=rgb(a),y=rgb(b);return hex(x.map((v,i)=>v*t+y[i]*(1-t)));}
+function isDark(h){const [r,g,b]=rgb(h);return (0.299*r+0.587*g+0.114*b)/255<0.6;}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function derive(c){
+  const bg=c.background,main=c.main,tx=c.text,ac=c.accent;
+  const ink=isDark(main)?'#ffffff':tx;
+  return {
+    page:hex(rgb(bg)),paper:mix('#ffffff',bg,.7),ink:hex(rgb(tx)),muted:mix(tx,bg,.62),wash:mix(tx,bg,.06),
+    hero:hex(rgb(main)),heroGlow:mix(main,bg,.16),heroInk:ink,
+    accent:hex(rgb(main)),action:hex(rgb(main)),actionInk:ink,
+    art:hex(rgb(ac)),artAlt:mix(ac,main,.7)
+  };
+}
+const D=DESIGN, K=derive(D.colors), P=D.preview, pr=D.products;
+const ini=esc((D.brand||'?').trim().charAt(0));
+// 글꼴 불러오기
+if(D.font.css){const l=document.createElement('link');l.rel='stylesheet';l.href=D.font.css;document.head.appendChild(l);}
+document.body.style.fontFamily='"'+D.font.family+'","Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif';
+const root=document.documentElement.style;
+Object.entries(K).forEach(([k,v])=>root.setProperty('--'+k,v));
+root.setProperty('--rb',D.radius.button+'px');root.setProperty('--rc',D.radius.card+'px');
+
+const logo=(cls)=>D.logo?`<span class="${cls}"><img src="${esc(D.logo)}" alt=""></span>`:`<span class="${cls}">${ini}</span>`;
+const slot=(p,extra='')=>`<div class="slot" ${extra}>${p.image?`<img src="${esc(p.image)}" alt="">`:esc(p.mark)}</div>`;
+const adSlot={mark:'★',image:''};
+const brandLine=()=>`<p class="pb">${logo('lg')}${esc(D.brand)}</p>`;
+
+const swInfo=[['메인','main','버튼 · 강조 글자'],['바탕','background','페이지'],['강조','accent','그림 · 막대'],['글자','text','본문']];
+const dKeys=['page','paper','ink','muted','wash','hero','heroGlow','heroInk','accent','action','actionInk','art','artAlt'];
+
+const phones=[
+ ['첫 화면',`${brandLine()}<h3>${esc(P.title)}</h3><p class="sub">${esc(D.brand)} 상품을 고르면 그 상품이 막대가 돼요.</p><div class="grow">${slot(pr[0])}</div><div class="btn p">게임 시작</div>`],
+ ['상품 고르기',`<h3 style="margin-top:8px">어떤 상품으로<br>도전할래요?</h3><div class="ptiles">${pr.map((p,i)=>`<div class="ptile${i===0?' on':''}">${slot(p)}${esc(p.label)}</div>`).join('')}</div><div style="flex:1"></div><div class="btn p">게임 시작</div>`],
+ ['게임',`<div class="hud"><div><small>점수</small><b>240</b></div><div class="dots"><i class="f"></i><i class="f"></i><i class="f"></i><i></i><i></i></div><div style="text-align:right"><small>최고 반응</small><b style="font-size:17px">0.31초</b></div></div><div class="field"><div class="lane"><div class="stick" style="top:8%"></div><div class="key">1</div></div><div class="lane"><div class="stick" style="top:34%"></div><div class="key">2</div></div><div class="lane"><div class="stick" style="top:58%;height:96px"></div><div class="key">3</div></div><div class="lane"><div class="stick" style="top:18%"></div><div class="key">4</div></div><div class="lane"><div class="key">5</div></div><div style="position:absolute;inset:0"><div class="zone z1" style="padding-left:30px">번개 손</div><div class="zone z2" style="padding-left:30px;height:25%">빠름</div><div class="zone z3" style="padding-left:30px;height:25%">좋아요</div><div class="zone z4" style="padding-left:30px">아슬아슬</div></div></div>`],
+ ['게임 뒤 광고',`<div class="pb">${logo('lg')}${esc(D.brand)}<span class="adtag">광고</span></div><div class="adimg">${slot(adSlot)}</div><h3 style="font-size:22px;margin:0 0 6px">${esc(P.adTitle)}</h3><p class="copy">${esc(P.adCopy)}</p><div class="btn ad" style="margin-bottom:8px">${esc(P.adButton)}</div><div class="btn s2" style="color:var(--muted)">결과 보기</div>`],
+ ['결과',`<p class="pb" style="color:var(--muted)">나의 막대 잡기 기록</p><div class="grow">${slot(pr[0])}</div><h3 style="margin:0;font-size:24px">${esc(pr[0].label)} · 340점</h3><p class="sub" style="margin:8px 0 20px">막대 5개 중 4개를 잡았어요.<br>친구에게 이 점수를 넘어 보라고 해 보세요.</p><div class="stack"><div class="btn p">공유</div><div class="btn s2">한 판 더</div></div>`]
+];
+
+function render(){
+document.getElementById('root').innerHTML=`
+<header class="head"><div class="hq" style="background:${K.hero};color:${K.heroInk}">${D.logo?`<img src="${esc(D.logo)}" alt="">`:ini}</div><div><h1>${esc(D.brand)}</h1><small>디자인 시스템 · <a href="./">서비스 홈으로</a></small></div></header>
+
+<section class="sec"><h2>색</h2><p class="lead">색 네 개만 정하면 나머지는 자동으로 계산돼요.</p>
+<div class="sw">${swInfo.map(([n,k,u])=>`<div class="swatch"><i style="background:${D.colors[k]}"></i><div><b>${n}</b><code>${hex(rgb(D.colors[k]))}</code><p>${u}</p></div></div>`).join('')}</div>
+<div class="derived">${dKeys.map(k=>`<div class="dv"><i style="background:${K[k]}"></i><b>${k}</b>${K[k]}</div>`).join('')}</div></section>
+
+<section class="sec"><h2>글꼴</h2><p class="lead">${esc(D.font.family)}</p>
+<div class="type"><div><small>제목 28px · 700</small><span style="font-size:28px;font-weight:700;letter-spacing:-.03em">내 빵을 골라 막대 잡기!</span></div><div><small>본문 16px · 400</small><span style="font-size:16px;font-weight:400">막대가 떨어지면 그 줄을 바로 눌러요.</span></div><div><small>버튼 17px · 700</small><span style="font-size:17px;font-weight:700">게임 시작</span></div></div></section>
+
+<section class="sec"><h2>부품</h2><p class="lead">버튼 모서리 ${D.radius.button}px, 카드 모서리 ${D.radius.card}px예요.</p>
+<div class="stage"><div class="row" style="margin-bottom:24px"><div class="btn p">게임 시작</div><div class="btn s2">한 판 더</div><div class="btn ad">${esc(P.adButton)}</div><span class="badge">막대 5개</span></div>
+<div class="tiles" style="margin-bottom:24px">${pr.map(p=>`<div class="tile">${slot(p)}${esc(p.label)}</div>`).join('')}</div>
+<div class="card"><b>${esc(D.brand)}</b><span>${esc(P.adCopy)}</span></div></div></section>
+
+<section class="sec"><h2>화면 5장</h2><p class="lead">실제 게임에 들어갈 화면 모습이에요.</p>
+<div class="phones">${phones.map(([n,h])=>`<div style="width:100%;display:flex;flex-direction:column;align-items:center"><p class="cap">${n}</p><div class="phone">${h}</div></div>`).join('')}</div></section>
+
+<section class="sec"><h2>공유 이미지 · 파비콘</h2><p class="lead">링크를 공유할 때 보이는 그림과 작은 아이콘이에요.</p>
+<div class="two"><div style="flex:1 1 320px;min-width:0"><div class="shareimg">${brandLine()}<div class="row2"><h3>${esc(P.title)}</h3><div class="three">${pr.map(p=>slot(p)).join('')}</div></div></div><p class="note">이 칸을 화면 캡처해 og.png로 저장해요</p></div>
+<div><div class="fav">${D.logo?`<img src="${esc(D.logo)}" alt="">`:ini}</div><p class="note">favicon.png로 저장해요</p></div></div></section>
+
+<section class="sec"><h2>Codex에 넘길 값</h2><p class="lead">아래 글을 전부 복사해서 Codex에 붙여 넣어요.</p>
+<textarea id="out" readonly></textarea><br><button class="pbtn" id="sel" type="button">전부 선택</button></section>`;
+
+const colorsLine='"colors": { '+dKeys.map(k=>`"${k}": "${K[k]}"`).join(', ')+' },';
+const design=`"design": { "font": { "family": ${JSON.stringify(D.font.family)}, "css": ${JSON.stringify(D.font.css)} }, "radius": { "button": ${D.radius.button}, "card": ${D.radius.card} } }`;
+const text=['[Codex에 넘길 값] Figma Make 디자인 시스템',colorsLine,design,'그림 파일: images/logo.png, images/item1.png, images/item2.png, images/item3.png, images/ad.png'].join('\n');
+const ta=document.getElementById('out');ta.value=text;
+document.getElementById('sel').onclick=()=>{ta.focus();ta.select();try{navigator.clipboard.writeText(text).catch(()=>{});}catch(e){}};
+}
+render();
+}
+</script>
+</body>
+</html>
